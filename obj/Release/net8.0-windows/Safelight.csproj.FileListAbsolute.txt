@@ -1,0 +1,14 @@
+C:\Users\Anas\Desktop\SafeLightCS\bin\Release\net8.0-windows\Safelight.exe
+C:\Users\Anas\Desktop\SafeLightCS\bin\Release\net8.0-windows\Safelight.deps.json
+C:\Users\Anas\Desktop\SafeLightCS\bin\Release\net8.0-windows\Safelight.runtimeconfig.json
+C:\Users\Anas\Desktop\SafeLightCS\bin\Release\net8.0-windows\Safelight.dll
+C:\Users\Anas\Desktop\SafeLightCS\bin\Release\net8.0-windows\Safelight.pdb
+C:\Users\Anas\Desktop\SafeLightCS\obj\Release\net8.0-windows\Safelight.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Anas\Desktop\SafeLightCS\obj\Release\net8.0-windows\Safelight.AssemblyInfoInputs.cache
+C:\Users\Anas\Desktop\SafeLightCS\obj\Release\net8.0-windows\Safelight.AssemblyInfo.cs
+C:\Users\Anas\Desktop\SafeLightCS\obj\Release\net8.0-windows\Safelight.csproj.CoreCompileInputs.cache
+C:\Users\Anas\Desktop\SafeLightCS\obj\Release\net8.0-windows\Safelight.dll
+C:\Users\Anas\Desktop\SafeLightCS\obj\Release\net8.0-windows\refint\Safelight.dll
+C:\Users\Anas\Desktop\SafeLightCS\obj\Release\net8.0-windows\Safelight.pdb
+C:\Users\Anas\Desktop\SafeLightCS\obj\Release\net8.0-windows\Safelight.genruntimeconfig.cache
+C:\Users\Anas\Desktop\SafeLightCS\obj\Release\net8.0-windows\ref\Safelight.dll
